@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>This Little Moment ✨</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  margin:0;
+  height:100vh;
+  background:linear-gradient(135deg,#fff0f6,#ffeaea);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-family:'Poppins',sans-serif;
+  overflow:hidden;
+}
+
+.float{
+  position:absolute;
+  top:-20px;
+  font-size:22px;
+  animation:fall linear infinite;
+}
+
+@keyframes fall{
+  to{transform:translateY(110vh);}
+}
+
+.card{
+  background:white;
+  padding:30px;
+  border-radius:26px;
+  text-align:center;
+  box-shadow:0 20px 45px rgba(0,0,0,0.15);
+}
+
+.dance{
+  font-size:40px;
+  animation:dance 0.8s infinite alternate;
+  margin-bottom:10px;
+}
+
+@keyframes dance{
+  from{transform:rotate(-8deg);}
+  to{transform:rotate(8deg);}
+}
+
+p{
+  font-size:14px;
+  color:#444;
+  line-height:1.6;
+}
+</style>
+</head>
+
+<body>
+
+<!-- floating emojis -->
+<span class="float" style="left:10%;animation-duration:6s;">🎀</span>
+<span class="float" style="left:30%;animation-duration:8s;">✨</span>
+<span class="float" style="left:50%;animation-duration:7s;">💗</span>
+<span class="float" style="left:70%;animation-duration:9s;">🫧</span>
+<span class="float" style="left:85%;animation-duration:6s;">🌻</span>
+
+<div class="card">
+  <div class="dance">💃</div>
+
+  <p>
+    Just this moment ☃️❤️‍🔥<br><br>
+Bharu,<br>                                                                                     
+    A small note from sri🎀<br>
+<br>
+    I hold you close, because you’re mine 🌸<br><br>
+
+    Love you💗<br>
+    
+  </p>
+</div>
+
+</body>
+</html>

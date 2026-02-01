@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>A Small Pause 🎀</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  margin:0;
+  height:100vh;
+  background:linear-gradient(135deg,#ffd6cc,#ffeaea);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-family:'Poppins',sans-serif;
+  overflow:hidden;
+}
+
+.card{
+  background:white;
+  width:90%;
+  max-width:360px;
+  padding:26px;
+  border-radius:24px;
+  text-align:center;
+  box-shadow:0 20px 45px rgba(0,0,0,0.15);
+}
+
+.options{
+  display:flex;
+  gap:12px;
+  margin:18px 0;
+}
+
+.option{
+  flex:1;
+  font-size:26px;
+  padding:14px 0;
+  border:2px solid #ffd1dc;
+  border-radius:16px;
+  cursor:pointer;
+}
+
+.desc{
+  font-size:14px;
+  color:#555;
+  min-height:40px;
+}
+
+button{
+  margin-top:18px;
+  padding:10px 20px;
+  border:none;
+  border-radius:18px;
+  background:#ff6f91;
+  color:white;
+  cursor:pointer;
+}
+.petal{
+  position:absolute;
+  top:-40px;
+  font-size:22px;
+  animation: fall linear infinite;
+  opacity:0.8;
+}
+
+@keyframes fall{
+  to{
+    transform: translateY(110vh) rotate(360deg);
+  }
+}
+
+</style>
+</head>
+
+<body>
+<span class="petal" style="left:10%; animation-duration:7s;">🌸</span>
+<span class="petal" style="left:25%; animation-duration:9s;">🌸</span>
+<span class="petal" style="left:45%; animation-duration:8s;">🌸</span>
+<span class="petal" style="left:65%; animation-duration:10s;">🌸</span>
+<span class="petal" style="left:85%; animation-duration:6s;">🌸</span>
+
+<div class="card">
+  <h2>Hey Bharu 🌻</h2>
+  <p>Choose one… just vibes 🫧✨</p>
+
+  <div class="options">
+    <div class="option" onclick="show(1)">🎠</div>
+    <div class="option" onclick="show(2)">🌻</div>
+    <div class="option" onclick="show(3)">🫧</div>
+  </div>
+
+  <div class="desc" id="desc"></div>
+
+  <button onclick="next()">Continue 🎀</button>
+</div>
+
+<script>
+function show(x){
+  let text="";
+  if(x==1) text="You like little joys 🎠💗 Soft hearts notice soft things 🌸";
+  if(x==2) text="Sunflower energy 🌻 Some people glow quietly ✨🫶";
+  if(x==3) text="Not everyone is rare 🫧🤍 But you are 😚";
+  document.getElementById("desc").innerHTML=text;
+}
+
+function next(){
+  window.location.href="valentine.html";
+}
+</script>
+
+</body>
+</html>
